@@ -1,5 +1,9 @@
+# Librerias necesarias
 numpy
 pandas
 matplotlib
 scikit-learn
 scipy
+
+# Comando de instalacion
+# pip install numpy pandas matplotlib scikit-learn scipy
